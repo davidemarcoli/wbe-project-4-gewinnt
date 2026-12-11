@@ -11,7 +11,7 @@ Ein «Vier gewinnt»-Spiel für zwei Spieler, implementiert mit HTML, CSS und Ja
 
 ## Links
 
-- **Spiel (GitHub Pages):** https://davidemarcoli.github.io/wbe-project-4-gewinnt/
+- **Spiel:** https://4-gewinnt.davidemarcoli.dev (Direct URL: https://davidemarcoli.github.io/wbe-project-4-gewinnt/)
 - **Repository:** https://github.com/davidemarcoli/wbe-project-4-gewinnt
 
 ## Spielregeln
