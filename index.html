@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4 gewinnt</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>4 gewinnt</h1>
+
+    <p id="status" class="status" aria-live="polite"></p>
+
+    <div id="board" class="board" role="grid" aria-label="Spielfeld"></div>
+
+    <div class="controls">
+      <button id="restart" type="button">Neues Spiel</button>
+    </div>
+
+    <div class="score">
+      <span><span class="chip red"></span> Rot: <strong id="score-red">0</strong></span>
+      <span><span class="chip yellow"></span> Gelb: <strong id="score-yellow">0</strong></span>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
